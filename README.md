@@ -1,2 +1,2 @@
-# psycopg2_binary
+# psycopg2
 for UIC lessons
